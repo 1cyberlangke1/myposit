@@ -1,0 +1,32 @@
+# 构建目录
+build/
+cmake-build-*/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+.vscode/
+
+# 编译中间文件
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CMake 生成
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# 其他
+*.log
+.DS_Store
+Thumbs.db
+tmp/
