@@ -1,0 +1,15 @@
+#!/bin/sh
+# commit-msg hook: 要求格式 "xx：描述"（中文冒号）
+MSG=$(cat "$1")
+# 检查是否有中文冒号
+case "$MSG" in
+  *：*) ;;
+  *) echo "错误：格式应为「xx：描述」（使用中文冒号「：」）"; exit 1 ;;
+esac
+# 取冒号前的第一个字符，检查是否中文（非 ASCII）
+PREFIX="${MSG%%：*}"
+C=$(printf "%d" "'$PREFIX" 2>/dev/null)
+if [ "$C" -lt 128 ] 2>/dev/null; then
+  echo "错误：冒号前应为中文"
+  exit 1
+fi
