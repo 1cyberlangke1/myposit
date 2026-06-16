@@ -1,6 +1,6 @@
 # myposit — C++23 Posit (Unum Type III)
 
-C++23 header-only posit arithmetic，支持**任意位宽**（8–2048+）。
+C++23 posit arithmetic，支持**任意位宽**（8–2048+）。核心为头文件，`#include "myposit.hpp"` 即可使用。
 
 ## 功能
 
